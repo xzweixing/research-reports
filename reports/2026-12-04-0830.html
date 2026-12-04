@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>主题投研报告 · 2026-12-04（周五）盘前</title>
+<style>
+  :root{
+    --up:#d92b2b; --down:#0a8f4e; --ink:#1f2430; --ink-2:#4a5160; --ink-3:#8a91a0;
+    --line:#e6e9ef; --bg:#f5f6f9; --card:#ffffff; --accent:#2557d6;
+    --tag-exp-bg:#fff4e5; --tag-exp-tx:#b96a00; --tag-exp-bd:#f5c98a;
+    --tag-land-bg:#e8f1ff; --tag-land-tx:#1d4fc0; --tag-land-bd:#b9cdf5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px;}
+  .wrap{max-width:960px;margin:0 auto;padding:28px 20px 48px;}
+  header.hero{background:linear-gradient(135deg,#1c2f6e 0%,#2557d6 70%,#3f7bf0 100%);color:#fff;border-radius:14px;padding:30px 34px;margin-bottom:26px;}
+  header.hero h1{font-size:26px;letter-spacing:1px;margin-bottom:8px;}
+  header.hero .meta{font-size:13px;opacity:.92;display:flex;flex-wrap:wrap;gap:14px;}
+  header.hero .meta span{background:rgba(255,255,255,.14);padding:2px 12px;border-radius:999px;}
+  .intro{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:24px;font-size:14px;color:var(--ink-2);}
+  .intro b{color:var(--ink);}
+  h2.sec{display:flex;align-items:center;gap:10px;font-size:19px;margin:30px 0 14px;padding-left:12px;border-left:5px solid var(--accent);}
+  h2.sec .no{color:var(--accent);font-size:15px;font-weight:700;}
+  h3.sub{font-size:15px;margin:18px 0 8px;color:var(--accent);}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;margin-bottom:10px;box-shadow:0 1px 3px rgba(30,40,70,.04);}
+  .item{padding:14px 0;border-bottom:1px dashed var(--line);}
+  .item:last-child{border-bottom:none;}
+  .item .head{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;margin-bottom:4px;}
+  .item .title{font-weight:700;font-size:15px;}
+  .item .title a{color:var(--ink);text-decoration:none;border-bottom:1px solid #c3d2f5;}
+  .item .title a:hover{color:var(--accent);}
+  .item .title a::after{content:" ↗";font-size:12px;color:var(--accent);font-weight:400;}
+  .tag{flex:none;font-size:12px;padding:1px 9px;border-radius:999px;border:1px solid;margin-top:2px;white-space:nowrap;}
+  .tag.exp{background:var(--tag-exp-bg);color:var(--tag-exp-tx);border-color:var(--tag-exp-bd);}
+  .tag.land{background:var(--tag-land-bg);color:var(--tag-land-tx);border-color:var(--tag-land-bd);}
+  .item .body{font-size:14px;color:var(--ink-2);}
+  .src{display:block;margin-top:5px;font-size:12px;color:var(--ink-3);}
+  .src a{color:var(--accent);text-decoration:none;}
+  .up{color:var(--up);font-weight:700;}
+  .down{color:var(--down);font-weight:700;}
+  .flat{color:var(--ink-3);font-weight:700;}
+  .watch{margin-top:8px;background:#f0f4ff;border:1px solid #d7e2fb;border-radius:8px;padding:8px 12px;font-size:13px;color:#2c3f7a;}
+  .watch b{color:var(--accent);}
+  table.stocks{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 4px;}
+  table.stocks th{background:#f0f4ff;color:#2c3f7a;font-weight:600;text-align:left;padding:7px 10px;border-bottom:2px solid #d7e2fb;white-space:nowrap;}
+  table.stocks td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  table.stocks td.num{white-space:nowrap;font-variant-numeric:tabular-nums;}
+  .cal table{font-size:13px;}
+  .cal td:first-child{white-space:nowrap;font-weight:700;color:var(--accent);}
+  .stockcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 18px 12px;margin-bottom:10px;}
+  .holdings{margin-top:34px;background:linear-gradient(180deg,#fffdf7 0%,#ffffff 140px);border:1px solid #f0dcb8;border-radius:14px;padding:4px 22px 20px;}
+  .holdings h2.sec{border-left-color:#d9822b;}
+  .holdings h2.sec .no{color:#d9822b;}
+  .holdings .lead{font-size:13px;color:var(--ink-3);margin:-6px 0 4px;}
+  .hcard{border:1px solid var(--line);border-radius:10px;padding:12px 16px 14px;margin:14px 0;background:#fff;}
+  .hcard h4{font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
+  .hcard .badge{font-size:12px;font-weight:400;padding:1px 9px;border-radius:999px;background:#eef2fb;color:#3b5aa8;border:1px solid #cfdbf5;}
+  .kv{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink-2);margin:4px 0 8px;}
+  .kv b{color:var(--ink);}
+  .callout{background:#fffaf0;border-left:4px solid #e0952a;border-radius:8px;padding:10px 14px;font-size:13.5px;color:#6d4b12;margin:10px 0 2px;}
+  .callout b{color:#a8620a;}
+  .thought{margin:10px 0;padding:12px 16px;border-radius:10px;background:#f7f9ff;border:1px solid #dfe7fb;font-size:14px;color:#2c3f7a;}
+  .thought b{color:var(--accent);}
+  .marketblock{margin-top:34px;background:linear-gradient(180deg,#f7fbff 0%,#ffffff 140px);border:1px solid #d8e4f8;border-radius:14px;padding:4px 22px 20px;}
+  .marketblock .lead{font-size:13px;color:var(--ink-3);margin:-6px 0 4px;}
+  .marketblock h3.sub{margin-top:16px;}
+  footer.disc{margin-top:36px;background:#fff;border:1px dashed #c8cedb;border-radius:12px;padding:16px 20px;font-size:13px;color:var(--ink-3);}
+  footer.disc b{color:var(--ink-2);}
+  @media (max-width:640px){ header.hero{padding:22px 20px;} .wrap{padding:16px 12px 40px;} table.stocks th,table.stocks td{padding:6px 6px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>主题投研报告 · 盘前版</h1>
+  <div class="meta">
+    <span>2026-12-04 周五 08:30</span>
+    <span>复盘基准：A股 12-03 收盘</span>
+    <span>美股/韩股：12-03 收盘</span>
+    <span>五大方向</span>
+  </div>
+</header>
+
+<div class="intro">
+  <b>阅读说明：</b>本报告为交易日盘前投研，行情一律采用<b>已收盘数据</b>——A股为上一交易日（2026-12-03 周四）15:00 收盘，美股为美东 12-03 收盘，韩股为 12-03 收盘；<b>全文未采用任何盘中快照</b>。个股/指数收盘价经腾讯行情接口与权威收评交叉核实，PE/市值按收盘价折算。新闻聚焦发布前 24 小时内的最新信号与未来两周提前量事件，均附可点击原文链接。涨跌色遵循 A 股习惯：<span class="up">红涨</span> / <span class="down">绿跌</span>。
+  <br><b>今日主线：</b>昨日 A 股缩量收跌但个股活跃（超 3500 股上涨），资金高低切换——<b>中国特化集团组建引爆化工/民爆，网安、量子科技接力涨停潮</b>，高位 AI 人气股退潮；隔夜外围<b>存储链大反攻</b>（美光 <span class="up">+5.78%</span>、SOX <span class="up">+3.90%</span>、AMD <span class="up">+7.14%</span>、闪迪 <span class="up">+12.27%</span>），韩股 KOSPI <span class="up">+3.17%</span> 六连涨，A 股存储链 12-03 普跌 1-2% 形成<b>补涨修复窗口</b>。持仓澜起 <span class="down">-0.88%</span>、宁德 <span class="down">-0.54%</span> 均缩量整理。
+</div>
+
+<!-- ============ 事件日历 ============ -->
+<h2 class="sec"><span class="no">00</span> 未来两周事件日历（12-04 → 12-18）</h2>
+<div class="card cal">
+<table class="stocks">
+<thead><tr><th style="width:110px;">日期</th><th>事件</th><th style="width:230px;">关注点 / 关联方向</th></tr></thead>
+<tbody>
+<tr><td>12-04 今日</td><td>美国对进口多晶硅加征 15% 关税生效；福建医保/商保目录药品挂网登记 12-08 截止</td><td>半导体 · 光伏出海 · 创新药</td></tr>
+<tr><td>12-06</td><td>长征三号乙遥123 发射风云四号M（西昌）</td><td>卫星</td></tr>
+<tr><td>12-07~13</td><td>2026 珠海航展开幕；恒指科技指数成分股 30→50 只（12-07 生效）；长十乙海上网系回收系统拟亮相</td><td>商业航天 · 港股科技</td></tr>
+<tr><td>12-08~11</td><td>SABCS 2026 圣安东尼奥乳腺癌大会（11 项中国创新药入选）</td><td>创新药 · HER2 数据读出</td></tr>
+<tr><td>12-08~09</td><td>美联储 12 月议息会议，决议北京时间 12-10 03:00（当前 3.75%-4.00%）</td><td>全球风险偏好 · 成长股估值</td></tr>
+<tr><td>12-09</td><td><b>博通 AVGO FY26Q4 财报</b>；美光 12-09 起恢复 350 亿美元回购</td><td>定制 ASIC · 存储资金面</td></tr>
+<tr><td>12-09~11</td><td>上海国际人形机器人全产业链展（2.5 万㎡/400+展商）；SEMICON Japan 2026（东京）</td><td>机器人零部件 · 半导体设备</td></tr>
+<tr><td>12-10</td><td>星网 GW 星座第31组组网发射（长征十二号）；量子科技/网安主题延续</td><td>卫星 · 主题轮动</td></tr>
+<tr><td>12-12~15</td><td><b>ASH 2026 第68届年会</b>（新奥尔良）：百济 MANGROVE 3期登全体大会、多款国产双抗/CAR-T 数据读出</td><td>创新药 · 血液瘤数据</td></tr>
+<tr><td>12-14</td><td>甲骨文 ORCL 财报；百济神州新奥尔良投资者活动</td><td>云 capex · 创新药</td></tr>
+<tr><td>12-15~16</td><td>2026 高工工业具身智能机器人年会（深圳，宇树/智元/埃斯顿参会）</td><td>机器人 · GGII 报告</td></tr>
+<tr><td>12-16</td><td>星舰第16飞（海岸警卫队通告指向 12-16，进度偏紧或延至月底，待官宣）</td><td>商业航天 · 星链V3</td></tr>
+<tr><td>12-17</td><td><b>美光 MU FY27Q1 财报</b>（盘后，预期营收约 615 亿美元）+ 卢特尼克听证；<b>兆易创新 GD32 开发者大会</b></td><td>存储板块最强催化 · 持仓双重节点</td></tr>
+<tr><td>12-21</td><td>星网 GW 星座第32组组网发射（长征八号甲）</td><td>卫星</td></tr>
+<tr><td>提前量</td><td>2027-01-10 稀土等 6 项出口管制暂停期到期；2027-01-27 镓锗锑石墨对美限制到期；2027-01 津巴布韦锂精矿出口禁令期限</td><td>小金属 · 稀土/锂</td></tr>
+</tbody>
+</table>
+<div class="watch"><b>提前量提示：</b>未来两周最密集的验证窗口在 <b>12-08~09</b>（SABCS 数据 + 美联储决议 + 博通财报三连）、<b>12-10</b>（星网组网）与 <b>12-17</b>（美光财报 + 兆易开发者大会，恰为持仓澜起的上下游双重催化）；<b>12-07 珠海航展</b>为商业航天主题窗口。</div>
+</div>
+
+<!-- ============ 01 卫星 ============ -->
+<h2 class="sec"><span class="no">01</span> 卫星 / 商业航天</h2>
+<div class="card">
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cnr.cn/newscenter/native/gd/20261203/t20261203_527890563.shtml">我国成功发射迪迩六号、迪迩十一号空间试验器组合体</a></span><span class="tag land">落地类</span></div><div class="body">12-02 晚快舟十一号酒泉一箭双星，"太空中试平台"搭载76项载荷入轨。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cnr.cn/">央广网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.jfdaily.com/staticsg/res/html/journal/detail.html?date=2026-12-04&id=549260&page=01">一条铁路南移 千帆星座上天</a></span><span class="tag land">落地类</span></div><div class="body">今晨头版：千帆成国内首个规模化组网商业低轨星座，松江"星-算-6G"生态成型。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://www.jfdaily.com/">解放日报/上观新闻</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.financialnews.com.cn/2026-12/03/content_462102.html">英伟达和SpaceX合作打造太空数据中心</a></span><span class="tag land">落地类</span></div><div class="body">Vera Rubin NVL72 太空版明年发射入轨，FCC 批准 Starmind 最多100万颗卫星部署。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.financialnews.com.cn/">中国金融新闻网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://m.21jingji.com/article/20261203/herald/2accd714e2a15391ea3bc3391eae45ad.html">英伟达入局、商业航天企业竞逐，太空数据中心加速落地</a></span><span class="tag land">落地类</span></div><div class="body">国星宇航 Qwen3-32B 在轨训练验证通过，银河航天双SAR智能星接入"太空云"。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://m.21jingji.com/">21世纪经济报道</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261202A06IMD00">12月，蓝箭朱雀火箭马上发射！（朱雀二号E一箭十星）</a></span><span class="tag exp">预期类</span></div><div class="body">朱雀二号E已运抵酒泉，12月一箭十星待发，十颗智能遥感卫星命名"京雄科创号"等。</div><span class="src">信息时间 2026-12-02 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻·商业航天er</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261201A055KU00">2026年中国火箭发射能突破一百次吗？（星网12月三发排期）</a></span><span class="tag exp">预期类</span></div><div class="body">星网12月排期：12-10 长十二打31组、12-21 长八甲打32组、12-29 长十二打34组。</div><span class="src">信息时间 2026-12-01 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻·商业航天er</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.spacenews.com.cn/article/1201-commercial-01">垣信卫星增资后估值约500亿元，千帆商业化进入倒计时</a></span><span class="tag exp">预期类</span></div><div class="body">千帆在轨274颗、年底目标324颗并启动商业化，估值看在轨数与收入曲线。</div><span class="src">信息时间 2026-12-01 ｜ 来源：<a href="https://www.spacenews.com.cn/">中国航天新闻网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://caifuhao.eastmoney.com/news/20261201203118023859080">中国商业航天2026年有望完成100次发射、500颗卫星入轨｜11月月报</a></span><span class="tag land">落地类</span></div><div class="body">截至11月底星网在轨252颗、千帆274颗、星链11290颗，11月国内融资6.5亿元。</div><span class="src">信息时间 2026-12-01 ｜ 来源：<a href="https://caifuhao.eastmoney.com/">东方财富财富号</a></span></div>
+</div>
+<h3 class="sub">板块代表个股 · 2026-12-03 收盘</h3>
+<table class="stocks"><thead><tr><th>代码</th><th>名称</th><th>收盘价</th><th>涨跌幅</th><th>观察</th></tr></thead><tbody>
+<tr><td>600118</td><td>中国卫星</td><td class="num">52.96</td><td class="num"><span class="down">-1.56%</span></td><td>GW/千帆总装龙头，前日大涨5.55%后回吐，成交19.6亿</td></tr>
+<tr><td>601698</td><td>中国卫通</td><td class="num">21.14</td><td class="num"><span class="up">+0.38%</span></td><td>卫星通信运营，海南测控公司布局，振幅7.67%</td></tr>
+<tr><td>300045</td><td>华力创通</td><td class="num">12.20</td><td class="num"><span class="down">-0.89%</span></td><td>卫星通信/导航芯片，换手5.09%活跃</td></tr>
+</tbody></table>
+<div class="watch"><b>跟踪要点：</b>主题从"发射事件驱动"切向"太空算力叙事"——英伟达×SpaceX 轨道数据中心 + 国星宇航在轨大模型训练，成为新增催化，但属远期预期、勿追高。近端确定性催化为 <b>12-07 珠海航展</b>、<b>12-10 星网31组组网</b>、朱雀二号E一箭十星待发。板块个股昨日普跌属前日大涨后的正常回吐，重点看中国卫星能否在52元附近缩量企稳。</div>
+
+<!-- ============ 02 存储 ============ -->
+<h2 class="sec"><span class="no">02</span> 存储 / AI / 半导体</h2>
+<div class="card">
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cls.cn/detail/2551762">DRAM连续10个月刷新历史最高价</a></span><span class="tag land">落地类</span></div><div class="body">DDR5 16GB 大宗价10月涨4%至52美元，连创10个月新高、较2025年末翻倍。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cls.cn/">财联社</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://finance.sina.com.cn/stock/bxjj/2026-12-03/doc-inkawmkc0285271.shtml">伯恩斯坦：DRAM涨价延续至2027年，NAND或率先见顶</a></span><span class="tag exp">预期类</span></div><div class="body">Q4常规DRAM合约价预计环比+9.2%、服务器DRAM+13%；NAND晶圆价11月首跌。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://finance.sina.com.cn/">新浪财经/格隆汇</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.ctee.com.tw/news/20261203700175-430501">NAND Flash Q4均价可望小涨，Q3五大厂营收创新高</a></span><span class="tag land">落地类</span></div><div class="body">Q3五大NAND厂营收季增25.2%，铠侠+40%重返第三；长约锁定2027年约半数产能。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.ctee.com.tw/">工商时报</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261203A09TZO00">瞄准AI存储红利，SK海力士设立大客户专属团队抢占HBM定制市场</a></span><span class="tag land">落地类</span></div><div class="body">为每位美国大客户设专属团队、从设计早期切入下一代HBM，龙仁厂备战投产。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻/首尔经济报</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml">黄仁勋出席美参议院听证会否认泄密，特朗普发文力挺</a></span><span class="tag land">落地类</span></div><div class="body">12-3 听证否认泄密并披露主动辞职细节；参院授权向商务部长卢特尼克发传票。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://www.chinanews.com.cn/">中国新闻网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.brokerpick.com/news/microns-dec-17-results-put-memory-pricing-and-2027-outlook-in-focus">Micron's Dec. 17 results put memory pricing and 2027 outlook in focus</a></span><span class="tag exp">预期类</span></div><div class="body">美光12-17财报指引营收615亿美元/EPS 38.15，定价与2027展望成焦点。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.brokerpick.com/">BrokerPick</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261203A07O2C00">中金：美国五大云厂商2026年资本开支预计超7700亿美元</a></span><span class="tag exp">预期类</span></div><div class="body">2026年同比+86.4%、2027年或超1万亿；AI资本开支进入"回报验证"阶段。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻/观点网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.gkzhan.com/news/detail/198070.html">长鑫科技成交额破百亿！国产DRAM龙头G5平台已量产</a></span><span class="tag land">落地类</span></div><div class="body">前三季营收2690亿/净利1320亿；G5平台11.95nm量产、LPDDR6商用。</div><span class="src">信息时间 2026-12-02 ｜ 来源：<a href="https://www.gkzhan.com/">智能制造网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261202A0GH6800">英伟达被华盛顿盯上后，博通的财报变得重要得多了</a></span><span class="tag exp">预期类</span></div><div class="body">12-09 博通财报重要性陡升，大摩列其为半导体首选；Oppenheimer看Anthropic成最大ASIC客户。</div><span class="src">信息时间 2026-12-02 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻</a></span></div>
+</div>
+<h3 class="sub">板块代表个股 · 2026-12-03 收盘</h3>
+<table class="stocks"><thead><tr><th>代码</th><th>名称</th><th>收盘价</th><th>涨跌幅</th><th>观察</th></tr></thead><tbody>
+<tr><td>688008</td><td>澜起科技</td><td class="num">153.80</td><td class="num"><span class="down">-0.88%</span></td><td>持仓股，DDR5接口+PCIe Retimer，缩量31.4亿，详见持仓专区</td></tr>
+<tr><td>603986</td><td>兆易创新</td><td class="num">240.92</td><td class="num"><span class="down">-2.05%</span></td><td>国产NOR/利基DRAM，成交68.9亿，12-17开发者大会催化</td></tr>
+<tr><td>301308</td><td>江波龙</td><td class="num">218.04</td><td class="num"><span class="down">-1.86%</span></td><td>存储模组，受益合约价上行，换手3.49%</td></tr>
+<tr><td>688525</td><td>佰维存储</td><td class="num">145.97</td><td class="num"><span class="down">-1.25%</span></td><td>先进封装+存储模组，成交23.1亿</td></tr>
+</tbody></table>
+<div class="watch"><b>跟踪要点：</b>A股存储股昨日普跌1-2%（跟跌高位科技退潮），但<b>隔夜外围存储链大反攻</b>——美光 +5.78%、SOX +3.90%、AMD +7.14%、闪迪 +12.27%、SK海力士ADR +6.88%，韩股海力士 +3.56%/三星 +2.81%，今日 A 股存储链存<b>补涨修复窗口</b>。基本面主线未变：DRAM强于NAND、企业级强于消费级（DRAM连创10个月新高、Q4服务器DRAM+13%），核心催化 <b>12-17 美光财报 + 兆易开发者大会</b>。注意 DRAM 反垄断诉讼、黄仁勋听证后续对情绪的扰动。</div>
+
+<!-- ============ 03 机器人 ============ -->
+<h2 class="sec"><span class="no">03</span> 机器人 / 物理AI</h2>
+<div class="card">
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cls.cn/detail/2552619">马斯克：人形机器人预计2027年Q4实现规模化生产</a></span><span class="tag exp">预期类</span></div><div class="body">特斯拉股东大会披露Optimus产线已投产，目标年产能100万台。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://www.cls.cn/">财联社/科创板日报</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://tech.ifeng.com/c/8yZcpoZuuDq">一文看懂2026特斯拉股东大会：Optimus明年底规模化生产</a></span><span class="tag exp">预期类</span></div><div class="body">马斯克规划2027Q4规模化量产，称长期或贡献约80%营收。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://tech.ifeng.com/">凤凰网科技</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html">工信部公开征求《人形机器人 电气安全要求》等9项强制性国标意见</a></span><span class="tag exp">预期类</span></div><div class="body">9项人形机器人强制国标立项公示，12-03至09征求意见，补齐强制标准空白。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.miit.gov.cn/">工业和信息化部</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cnr.cn/newscenter/native/gd/20261203/t20261203_527890564.shtml">我国拟制定标准规范人形机器人伦理设计要求</a></span><span class="tag exp">预期类</span></div><div class="body">伦理强制国标补空白，覆盖数据隐私、人机交互硬性边界等条款。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cnr.cn/">央广网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261203A0BAMF00">600亿的智元和V型反转的宇树，具身智能再度升温？</a></span><span class="tag land">落地类</span></div><div class="body">智元完成数十亿元融资估值超600亿；宇树市值回升至3000亿。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻/观察者网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261203A0AMT000">何小鹏：小鹏人形机器人定价将超过30万元，利润接近汽车业务4倍</a></span><span class="tag exp">预期类</span></div><div class="body">IRON机器人2027年1月硬件量产，98%供外部商业伙伴。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻/财联社</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.miit-eidc.com/art/2026/8/24/art_504_2422.html">2026上海人形机器人展12月9日重磅启幕</a></span><span class="tag exp">预期类</span></div><div class="body">2.5万㎡、400+展商全产业链展会，12-09~11同期2场主论坛+5大分论坛。</div><span class="src">信息时间 2026-08-24（会期12-09~11）｜ 来源：<a href="https://www.miit-eidc.com/">工信部装备工业发展中心</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://finance.sina.com.cn/roll/2026-11-27/doc-inkaczqh7833404.shtml">70+企业确定演讲展示，2026高工工业具身年会12-15~16深圳举行</a></span><span class="tag exp">预期类</span></div><div class="body">宇树、智元、埃斯顿等出席，GGII年度报告与金球奖同期发布。</div><span class="src">信息时间 2026-11-27（会期12-15~16）｜ 来源：<a href="https://finance.sina.com.cn/">新浪财经/高工机器人</a></span></div>
+</div>
+<h3 class="sub">板块代表个股 · 2026-12-03 收盘</h3>
+<table class="stocks"><thead><tr><th>代码</th><th>名称</th><th>收盘价</th><th>涨跌幅</th><th>观察</th></tr></thead><tbody>
+<tr><td>002050</td><td>三花智控</td><td class="num">34.09</td><td class="num"><span class="down">-2.35%</span></td><td>机电执行器批量交付爬坡，受高位科技退潮拖累</td></tr>
+<tr><td>003021</td><td>兆威机电</td><td class="num">91.44</td><td class="num"><span class="down">-0.94%</span></td><td>灵巧手/微型传动，相对抗跌，振幅4.14%</td></tr>
+<tr><td>601689</td><td>拓普集团</td><td class="num">50.15</td><td class="num"><span class="down">-3.89%</span></td><td>机器人执行器+汽零，板块跌幅居前</td></tr>
+<tr><td>002747</td><td>埃斯顿</td><td class="num">29.13</td><td class="num"><span class="down">-3.16%</span></td><td>工业机器人本体，跟随板块回调</td></tr>
+</tbody></table>
+<div class="watch"><b>跟踪要点：</b>昨夜特斯拉股东大会给出<b>2027Q4 规模化量产</b>时间表（目标年产能100万台），为执行器/丝杠/灵巧手链条定调；国内侧工信部9项强制国标公示（12-03~09）、智元600亿融资，产业催化密集。但需警惕：A股机器人板块昨日随高位科技退潮普跌（拓普 -3.89%、埃斯顿 -3.16%），且商务部 12-29 起对部分腿式机器人实施出口管制，短期情绪有扰动。未来两周看 <b>12-09~11 上海人形机器人展</b>、<b>12-15~16 高工年会</b>能否形成催化。</div>
+
+<!-- ============ 04 创新药 ============ -->
+<h2 class="sec"><span class="no">04</span> 创新药</h2>
+<div class="card">
+  <div class="item"><div class="head"><span class="title"><a href="https://bydrug.pharmcube.com/news/detail/154f01bcd3f8ca25524df2081eecb8ae">天广实登陆北交所，三抗MBS314海外授权近12亿美元</a></span><span class="tag land">落地类</span></div><div class="body">三抗MBS314授权Bravera总额近12亿美元，上市首日涨40%。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://bydrug.pharmcube.com/">医药魔方 ByDrug</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.phirda.com/artilce_44405.html">和黄医药杀入自免赛道：HMPL-A830授权GSK首付1.1亿美元</a></span><span class="tag land">落地类</span></div><div class="body">索乐匹尼布获批，ATTC新药HMPL-A830授权GSK，首付1.1亿美元。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://www.phirda.com/">蒲公英Ouryao</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cnr.cn/jingji/ycbd/20261203/t20261203_527891399.shtml">是什么催动了港股创新药ETF三连涨？</a></span><span class="tag land">落地类</span></div><div class="body">前11月出海授权164笔、潜在总额1688亿美元，已超2025全年。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cnr.cn/">央广网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://mp.weixin.qq.com/s?__biz=Mzg3OTg4OTc0NA==&mid=2247541884&idx=1&sn=2bbade96e82d0701a014205636ab5474">2026 SABCS前瞻｜乳腺癌治疗领域研究速览</a></span><span class="tag exp">预期类</span></div><div class="body">11项中国创新药入选SABCS（12-08~11），涉达尔西利、瑞康曲妥珠单抗等。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://mp.weixin.qq.com/">爱医时空</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261201A0E6QU00">历史新高，创新药一哥双喜临门：百济45篇摘要入选ASH</a></span><span class="tag exp">预期类</span></div><div class="body">百济MANGROVE登ASH全体大会（Plenary），CLL数据亮眼。</div><span class="src">信息时间 2026-12-01 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.phirda.com/artilce_44407.html">全球首个！国产渐冻症新药获FDA暂定批准上市</a></span><span class="tag land">落地类</span></div><div class="body">澳宗生物依达拉奉口服片获FDA暂定批准，商业化或待2029年。</div><span class="src">信息时间 2026-12-03（事件日12-02）｜ 来源：<a href="https://www.phirda.com/">蒲公英Ouryao</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://ybj.haikou.gov.cn/hksybj/zxjd/202612/d941a5edb84742c8be1bec43593699ba.shtml">新版医保药品目录公布，一文读懂新增药品将惠及哪些患者</a></span><span class="tag land">落地类</span></div><div class="body">双目录新增107种药、51个1类创新药，2027-01-01执行。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://ybj.haikou.gov.cn/">海口市医保局</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://data.eastmoney.com/notices/detail/600276/AN202612021832302062.html">恒瑞医药关于获得药物临床试验批准通知书的公告</a></span><span class="tag land">落地类</span></div><div class="body">恒瑞镥[177Lu]氧奥曲肽获批III期临床，对标原研8亿美元品种。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://data.eastmoney.com/">东方财富网（公司公告）</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://stock.10jqka.com.cn/20261203/c682494733.shtml">创新药产业链价值持续释放，康方生物、再鼎医药等纷纷上涨</a></span><span class="tag land">落地类</span></div><div class="body">康方依沃西HARMONi-3击败K药，12-03收涨10.82%，机构上调目标价。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.10jqka.com.cn/">同花顺/制药网</a></span></div>
+</div>
+<h3 class="sub">板块代表个股 · 2026-12-03 收盘</h3>
+<table class="stocks"><thead><tr><th>代码</th><th>名称</th><th>收盘价</th><th>涨跌幅</th><th>观察</th></tr></thead><tbody>
+<tr><td>600276</td><td>恒瑞医药</td><td class="num">47.98</td><td class="num"><span class="up">+0.50%</span></td><td>镥[177Lu]氧奥曲肽获批III期临床，温和收红</td></tr>
+<tr><td>688235</td><td>百济神州</td><td class="num">295.75</td><td class="num"><span class="up">+0.90%</span></td><td>ASH 45篇摘要入选、MANGROVE登全体大会，成交7.8亿</td></tr>
+<tr><td>603259</td><td>药明康德</td><td class="num">152.30</td><td class="num"><span class="up">+1.67%</span></td><td>CXO订单加速，成交34.3亿，板块领涨</td></tr>
+</tbody></table>
+<div class="watch"><b>跟踪要点：</b>创新药昨日逆势收红（药明 +1.67%、百济 +0.90%），成为弱市中的确定性主线——"数据+政策+出海"三重共振。出海端前11月潜在总额 1688 亿美元已超2025全年，天广实三抗近12亿美元、和黄 HMPL-A830授权GSK 持续验证。未来两周核心是 <b>12-08~11 SABCS</b>（11项中国药入选）与 <b>12-12~15 ASH</b>（百济 MANGROVE 全体大会、多款国产双抗/CAR-T 数据读出），叠加医保双目录 2027-01-01 执行前的各省挂网落地。</div>
+
+<!-- ============ 05 电池小金属 ============ -->
+<h2 class="sec"><span class="no">05</span> 电池 / 小金属（锂、稀土、钨等）</h2>
+<div class="card">
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cls.cn/detail/2551487">碳酸锂期货主力日内涨4%，报89780元/吨</a></span><span class="tag land">落地类</span></div><div class="body">碳酸锂主力连续第三日收涨，空头回补驱动，期货强势修复。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cls.cn/">财联社</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://finance.sina.com.cn/money/future/wemedia/2026-12-04/doc-inkaxnvs9673496.shtml">广州金控期货12·3日报：碳酸锂连续第三日收涨，社会库存年内新低</a></span><span class="tag land">落地类</span></div><div class="body">雅宝智利罢工传闻+津巴布韦出口限制临近提振，社会库存90550吨年内新低。</div><span class="src">信息时间 2026-12-04 ｜ 来源：<a href="https://finance.sina.com.cn/">新浪财经</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkaviwh6437286.shtml">华泰期货：供应扰动锂价反弹，氢氧化锂中期宽松格局未改</a></span><span class="tag exp">预期类</span></div><div class="body">电碳现货84600-89000元/吨，社会库存连降、仓单低位，反弹但中期仍宽松。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://finance.sina.com.cn/">新浪财经/华泰期货</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://www.cs.com.cn/ssgs/01/2026/12/03/detail_2026120310056319.html">中证网：新兴应用场景增加，稀土永磁板块受关注</a></span><span class="tag exp">预期类</span></div><div class="body">高盛上调2027氧化镨钕缺口至6900吨，镨钕金属报近90万/吨，机器人打开增量。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://www.cs.com.cn/">中国证券报·中证网</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://hq.smm.cn/rare-earth/category/201102250162">SMM：12月3日镨钕氧化物均价738000元/吨</a></span><span class="tag land">落地类</span></div><div class="body">现货报价73.8-73.9万，上游报价稀缺，下游采购意向相近。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://hq.smm.cn/">上海有色网SMM</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://m.21jingji.com/article/20261203/herald/c1f8f5efc20797ccc2eabe287e758528.html">张瑜：美国关税再梳理——现状、新301与"1月10日"节点</a></span><span class="tag exp">预期类</span></div><div class="body">1-10 中美双方出口管制暂停安排同步到期，中方稀土管制暂停亦在列。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://m.21jingji.com/">21财经</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://thj.mysteel.com/a/26120310/78479FB2325E805F.html">Mysteel早报：12月3日钨系价格持稳，黑钨精矿39.3万/吨、APT 57万/吨</a></span><span class="tag land">落地类</span></div><div class="body">钨精矿39.3万元/吨、APT 57万元/吨持稳，钨市延续高位盘整。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://thj.mysteel.com/">上海钢联Mysteel</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261203A0AKDF00">摩根大通：电池行业四季度环比降1%，2027开局偏谨慎</a></span><span class="tag exp">预期类</span></div><div class="body">宁德9月起连续减产、Q4排产环比降9%；铁锂同比+36%、三元-29%分化。</div><span class="src">信息时间 2026-12-03 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://news.qq.com/rain/a/20261202A0G9Y400">宁德时代累计回购68.1亿元，全部注销</a></span><span class="tag land">落地类</span></div><div class="body">200-400亿回购计划实施超三成，前三季度净利645.3亿元同比+31.6%。</div><span class="src">信息时间 2026-12-02 ｜ 来源：<a href="https://news.qq.com/">腾讯新闻/每日经济新闻</a></span></div>
+  <div class="item"><div class="head"><span class="title"><a href="https://cfi.net.cn/p20261202000285.html">刚果(金)暂停钴出口，钴价大涨利好华友钴业</a></span><span class="tag land">落地类</span></div><div class="body">11-30起四个月出口禁令，电解钴周涨32%，供给冲击或在2027春节后显现。</div><span class="src">信息时间 2026-12-02 ｜ 来源：<a href="https://cfi.net.cn/">中财网</a></span></div>
+</div>
+<h3 class="sub">板块代表个股 · 2026-12-03 收盘</h3>
+<table class="stocks"><thead><tr><th>代码</th><th>名称</th><th>收盘价</th><th>涨跌幅</th><th>观察</th></tr></thead><tbody>
+<tr><td>300750</td><td>宁德时代</td><td class="num">211.65</td><td class="num"><span class="down">-0.54%</span></td><td>持仓股，缩量80.6亿，详见持仓专区</td></tr>
+<tr><td>600111</td><td>北方稀土</td><td class="num">34.80</td><td class="num"><span class="down">-2.58%</span></td><td>镨钕高位僵持，昨日稀土永磁偏弱领跌</td></tr>
+<tr><td>002460</td><td>赣锋锂业</td><td class="num">35.00</td><td class="num"><span class="up">+1.16%</span></td><td>碳酸锂三连涨+加码刚果锂矿期权，收红</td></tr>
+<tr><td>603799</td><td>华友钴业</td><td class="num">33.99</td><td class="num"><span class="up">+1.74%</span></td><td>刚果钴禁令利好钴价，板块领涨</td></tr>
+</tbody></table>
+<div class="watch"><b>跟踪要点：</b>碳酸锂主力 LC2701 昨日收 <b>89780 元/吨（+4%）</b>，连续第三日收涨，社会库存降至90550吨年内新低，但机构（华泰/摩根大通）仍判"空头回补、中期宽松未改"，12月锂电排产环比转负（宁德Q4环比-9%）为需求隐忧。小金属侧分化：<b>稀土永磁偏弱</b>（北方稀土 -2.58%，高盛看五年供不应求但高位僵持），<b>钴/锂收红</b>（刚果钴禁令+碳酸锂反弹）。核心提前量：<b>2027-01-10 稀土等6项管制暂停期到期</b>，未来两周为续期博弈观察窗口。</div>
+
+<!-- ============ 06 持仓专区 ============ -->
+<div class="holdings">
+<h2 class="sec"><span class="no">06</span> 我的持仓专区 · 澜起科技 &amp; 宁德时代</h2>
+<div class="lead">收盘口径：2026-12-03（周四）15:00 ｜ 澜起成本 210 元/1000 股；宁德仅做价格与估值分析</div>
+
+<h3 class="sub">① 持仓股收盘数据表（2026-12-03 收盘）</h3>
+<table class="stocks"><thead><tr><th>标的</th><th>收盘</th><th>涨跌幅</th><th>开/高/低</th><th>成交额</th><th>换手</th><th>PE(动)</th><th>总市值</th></tr></thead><tbody>
+<tr><td><b>澜起科技</b><br>688008</td><td class="num">153.80</td><td class="num"><span class="down">-0.88%</span></td><td class="num">153.05/155.99/152.10</td><td class="num">31.45亿</td><td class="num">1.78%</td><td class="num">≈48.9</td><td class="num">≈1877亿</td></tr>
+<tr><td><b>宁德时代</b><br>300750</td><td class="num">211.65</td><td class="num"><span class="down">-0.54%</span></td><td class="num">210.00/215.05/210.00</td><td class="num">80.55亿</td><td class="num">0.89%</td><td class="num">≈11.2</td><td class="num">≈9794亿</td></tr>
+</tbody></table>
+<div class="callout">澜起科技 1000 股，成本 210 元 → 12-03 收盘 153.80 元，浮亏 <b>-56,200 元 / -26.76%</b>（较上一轮 -26.11% 略走阔）。宁德仅作价格估值观察，PE(动)≈11.2、PB≈2.53，处于历史低位。</div>
+
+<h3 class="sub">② 海外对照表</h3>
+<table class="stocks"><thead><tr><th>对照标的</th><th>收盘</th><th>涨跌幅</th><th>交易日</th><th>数据来源</th></tr></thead><tbody>
+<tr><td><b>澜起对标</b></td><td colspan="4" style="color:var(--ink-3);font-size:12px;">—— 存储接口/AI 互连链 ——</td></tr>
+<tr><td>费城半导体 SOX</td><td class="num">点位暂缺</td><td class="num"><span class="up">+3.90%</span></td><td>美东 12-03</td><td><a href="https://news.qq.com/rain/a/20261204A052KD00">第一财经（腾讯转载）</a>（SOXX ETF 147.30 <span class="up">+4.35%</span>，腾讯行情）</td></tr>
+<tr><td>美光 MU</td><td class="num">761.10</td><td class="num"><span class="up">+5.78%</span></td><td>美东 12-03</td><td>腾讯行情</td></tr>
+<tr><td>英伟达 NVDA</td><td class="num">150.57</td><td class="num"><span class="down">-0.76%</span></td><td>美东 12-03</td><td>腾讯行情（黄仁勋听证逆板块下跌）</td></tr>
+<tr><td>SK海力士 000660</td><td class="num">1,337,000韩元</td><td class="num"><span class="up">+3.56%</span></td><td>韩股 12-03</td><td><a href="https://cn.yna.co.kr/view/PYH20261203171600881">韩联社中文网</a></td></tr>
+<tr><td>三星电子 005930</td><td class="num">201,000韩元</td><td class="num"><span class="up">+2.81%</span></td><td>韩股 12-03</td><td><a href="https://ajudaily.com/view/20261203075406076">亚洲日报</a></td></tr>
+<tr><td>KOSPI 指数</td><td class="num">5,518.27</td><td class="num"><span class="up">+3.17%</span></td><td>韩股 12-03</td><td><a href="https://cn.yna.co.kr/view/PYH20261203171600881">韩联社</a>（六连涨，重回5500上方）</td></tr>
+<tr><td><b>宁德对标</b></td><td colspan="4" style="color:var(--ink-3);font-size:12px;">—— 全球动力电池 ——</td></tr>
+<tr><td>LG新能源 373220</td><td class="num">326,500韩元</td><td class="num"><span class="up">+2.19%</span></td><td>韩股 12-03</td><td><a href="https://cn.yna.co.kr/view/PYH20261203171600881">韩联社中文网</a></td></tr>
+<tr><td>SK Innovation 096770</td><td class="num">收盘数据暂缺</td><td class="num">—</td><td>韩股 12-03</td><td>公开渠道未披露收盘价</td></tr>
+<tr><td>EcoPro BM 247540</td><td class="num">收盘数据暂缺</td><td class="num">—</td><td>韩股 12-03</td><td>公开渠道未披露收盘价</td></tr>
+<tr><td>POSCO Future M 003670</td><td class="num">收盘数据暂缺</td><td class="num">—</td><td>韩股 12-03</td><td>公开渠道未披露收盘价</td></tr>
+<tr><td>三星SDI 006400</td><td class="num">收盘数据暂缺</td><td class="num">—</td><td>韩股 12-03</td><td>公开渠道未披露收盘价</td></tr>
+<tr><td>特斯拉 TSLA</td><td class="num">424.76</td><td class="num"><span class="up">+0.04%</span></td><td>美东 12-03</td><td>腾讯行情</td></tr>
+<tr><td>A股电池板块指数</td><td class="num">1680.65（新能源000941）</td><td class="num"><span class="down">-0.02%</span></td><td>A股 12-03</td><td>腾讯行情（中证新能399808 1837.76 <span class="up">+0.17%</span>）</td></tr>
+</tbody></table>
+
+<div class="hcard">
+<h4>澜起科技 <span class="badge">1000股 · 成本210</span> <span class="down">12-03收153.80 (-0.88%)</span></h4>
+<div class="kv"><span>收盘 <b>153.80</b></span><span>区间 <b>152.10~155.99</b></span><span>成交 <b>31.45亿</b></span><span>换手 <b>1.78%</b></span><span>PE(动) <b>≈48.9</b></span><span>市值 <b>≈1877亿</b></span></div>
+<div class="callout"><b>一句话看懂：</b>DDR5 内存接口芯片全球龙头，AI 服务器 CPU 与 DRAM 之间的"高速桥梁"，业绩与 DRAM 模组出货量、PCIe 5.0/CXL 渗透率强相关；昨日缩量微跌 0.88%，仍深套成本 210 元，但隔夜海外存储链大反攻为其提供修复弹性。</div>
+</div>
+
+<div class="hcard">
+<h4>宁德时代 <span class="badge">价格估值观察</span> <span class="down">12-03收211.65 (-0.54%)</span></h4>
+<div class="kv"><span>收盘 <b>211.65</b></span><span>区间 <b>210.00~215.05</b></span><span>成交 <b>80.55亿</b></span><span>换手 <b>0.89%</b></span><span>PE(动) <b>≈11.2</b></span><span>PB <b>≈2.53</b></span></div>
+<div class="callout"><b>一句话看懂：</b>全球动力/储能电池龙头，昨日缩量微跌 0.54%、盘中在210元整数关获得支撑；估值 PE≈11.2 处于历史低位，回购68.1亿全部注销+储能订单超100GWh提供中长期支撑，但12月排产环比转负、碳酸锂反弹为空头回补，短期缺新增量。</div>
+</div>
+
+<h3 class="sub">③ 我的想法（关键价位 / 事件节点 / 仓位纪律）</h3>
+<div class="thought">
+<b>1｜澜起：缩量整理、弹性在外围，158→160 仍是关键压力位。</b>12-03 收 153.80（<span class="down">-0.88%</span>），成交萎缩至31.4亿、换手1.78%，属高位科技退潮下的缩量回踩，距成本 210 元仍有 -26.76%（浮亏 5.62 万）。上方 <b>156（昨日高点）→158→160 元</b>为短线压力带，需放量站稳才打开修复空间；下方 <b>152（昨日低点）→150 元</b>为箱体下沿。<b>纪律：</b>不加仓摊薄、不追反弹，隔夜美光 +5.78%/SOX +3.90% 的外围利好或带来今日补涨，但需看能否放量站稳 156，反弹到压力位仍以观察为主。
+</div>
+<div class="thought">
+<b>2｜澜起海外映射今日转为正向，是本周最重要的边际变化。</b>隔夜美股存储链全面反攻——MU <span class="up">+5.78%</span>、SOX <span class="up">+3.90%</span>、AMD <span class="up">+7.14%</span>、闪迪 <span class="up">+12.27%</span>；韩股海力士 <span class="up">+3.56%</span>、三星 <span class="up">+2.81%</span>、KOSPI 六连涨 <span class="up">+3.17%</span>。NVDA 因黄仁勋听证逆势 <span class="down">-0.76%</span> 是唯一杂音。<b>持仓以基本面为锚</b>：DRAM连创10个月新高、Q4服务器DRAM+13% 的景气未变，但博通（12-09）、美光（12-17）财报才是资金重新定价的验证点。
+</div>
+<div class="thought">
+<b>3｜宁德：210 整数关获支撑、缩量到极致，只看价格不看叙事。</b>12-03 收 211.65（<span class="down">-0.54%</span>），盘中最低触及210.00后企稳，成交进一步萎缩至80.6亿、换手仅0.89%——缩量到极致往往是变盘前兆。参考区间：下方 <b>210（昨日低点）→205 元</b>，上方 <b>215（昨日高点）→220 元</b>。PE(动)≈11.2、PB≈2.53 处历史低位，回购注销+储能订单提供中长期支撑；但Q4排产环比-9%、碳酸锂反弹为空头回补，短期缺乏催化。<b>纪律：</b>价格估值观察为主，等210支撑有效性确认，不因单日波动情绪化操作。
+</div>
+<div class="thought">
+<b>4｜仓位纪律总纲。</b>两只持仓仍处"深套反弹（澜起）"与"估值低位缩量（宁德）"状态，均非趋势右侧。<b>不追高、不恐慌杀跌、不满仓单押赛道</b>；把 <b>12-08~09</b>（SABCS+美联储决议+博通财报）、<b>12-17</b>（美光财报+兆易大会，澜起上下游双重节点）作为两个核心决策观察点，事件兑现前保持现有仓位、不新增风险敞口。
+</div>
+</div>
+
+<!-- ============ 07 大盘回顾 ============ -->
+<div class="marketblock">
+<h2 class="sec"><span class="no">07</span> 大盘回顾（2026-12-03 收盘）</h2>
+<div class="lead">指数与个股行情均为 2026-12-03（周四）15:00 收盘口径，经腾讯行情接口 + 权威收评交叉核实</div>
+
+<table class="stocks"><thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>成交额</th><th>备注</th></tr></thead><tbody>
+<tr><td>上证指数 000001</td><td class="num">3664.02</td><td class="num"><span class="down">-0.10%</span></td><td class="num">7287亿</td><td>缩量小跌，围绕3660震荡</td></tr>
+<tr><td>深证成指 399001</td><td class="num">11035.20</td><td class="num"><span class="down">-0.25%</span></td><td class="num">8996亿</td><td>科技股回调拖累</td></tr>
+<tr><td>创业板指 399006</td><td class="num">2464.51</td><td class="num"><span class="down">-0.80%</span></td><td class="num">4281亿</td><td>高位人气股退潮</td></tr>
+<tr><td>科创50 000688</td><td class="num">1383.20</td><td class="num"><span class="down">-1.04%</span></td><td class="num">872.5亿</td><td>跌幅居前，半导体回调</td></tr>
+<tr><td>北证50</td><td class="num">879.50</td><td class="num"><span class="down">-0.06%</span></td><td class="num">161.7亿</td><td>基本平收</td></tr>
+<tr><td>沪深300</td><td class="num">4059.93</td><td class="num"><span class="down">-0.40%</span></td><td class="num">3751亿</td><td>权重股偏弱</td></tr>
+<tr><td>上证50</td><td class="num">2832.44</td><td class="num"><span class="down">-0.23%</span></td><td class="num">992亿</td><td>大盘蓝筹微跌</td></tr>
+<tr><td>两市合计</td><td class="num">—</td><td class="num">—</td><td class="num">约1.63万亿</td><td>较上日缩量约1900亿（收评补齐）</td></tr>
+</tbody></table>
+<div class="callout"><b>涨跌家数：</b>全市场约 <span class="up">3368 只上涨</span> / <span class="down">1690 只下跌</span>（沪深口径 3393涨/1728跌，超3500股飘红），<span class="up">91 只涨停</span> / <span class="down">14 只跌停</span>；沪市主力资金净流出 123.7 亿元（超大单净流出69.15亿、大单净流出54.58亿）。</div>
+
+<h3 class="sub">涨幅居前板块（2026-12-03 收评）</h3>
+<table class="stocks"><thead><tr><th>板块</th><th>涨跌幅</th><th>代表个股（收盘价 / 涨跌幅）</th></tr></thead><tbody>
+<tr><td>网络安全</td><td class="num"><span class="up">+3.01%</span>（21股涨停）</td><td>科大国创 25.79 <span class="up">+20.01%</span>、山石网科 20.40 <span class="up">+20.00%</span>、格尔软件 17.61 <span class="up">+9.99%</span>（4天3板）</td></tr>
+<tr><td>基础化工</td><td class="num"><span class="up">+2.26%</span>（34股涨停）</td><td>正丹股份 13.42 <span class="up">+20.04%</span>、长华化学 22.44 <span class="up">+20.00%</span>、金牛化工 15.79 <span class="up">+10.03%</span></td></tr>
+<tr><td>民爆概念</td><td class="num"><span class="up">涨停潮</span></td><td>江南化工 6.78 <span class="up">+10.06%</span>、易普力 9.41 <span class="up">+10.06%</span>、壶化股份 14.04 涨停（催化：国务院批准组建中国特化集团）</td></tr>
+<tr><td>电子特气</td><td class="num"><span class="up">走强</span></td><td>中船特气 <span class="up">+20%</span>涨停、凯美特气 12.60 <span class="up">+10.04%</span>、昊华科技 35.22 <span class="up">+9.99%</span></td></tr>
+<tr><td>量子科技</td><td class="num"><span class="up">走强</span></td><td>国盾量子、科大国创、中科江南上涨，吉大正元4天3板涨停</td></tr>
+<tr><td>华为算力/软件</td><td class="num"><span class="up">活跃</span></td><td>常山北明 22.36 <span class="up">+9.99%</span>（6连板）、荣联科技 12.60 <span class="up">+10.04%</span>（10天7板）</td></tr>
+</tbody></table>
+
+<h3 class="sub">跌幅居前板块（2026-12-03 收评）</h3>
+<table class="stocks"><thead><tr><th>板块</th><th>涨跌幅</th><th>代表个股（收盘涨跌幅）</th></tr></thead><tbody>
+<tr><td>影视院线/AI漫剧</td><td class="num"><span class="down">领跌</span></td><td>文投控股跌停、芒果超媒 <span class="down">跌超10%</span></td></tr>
+<tr><td>元件/GPU</td><td class="num"><span class="down">走弱</span></td><td>沐曦股份 <span class="down">跌超6%</span>、寒武纪 <span class="down">跌近5%</span></td></tr>
+<tr><td>减速器/人形机器人</td><td class="num"><span class="down">走弱</span></td><td>光洋股份、长华集团双双跌停</td></tr>
+<tr><td>零售</td><td class="num"><span class="down">走弱</span></td><td>杭州解百、中央商场跌停</td></tr>
+<tr><td>稀土永磁</td><td class="num"><span class="down">偏弱</span></td><td>北方稀土 <span class="down">-2.58%</span>，高位僵持</td></tr>
+<tr><td>厨卫电器/白酒</td><td class="num"><span class="down">走低</span></td><td>板块整体调整</td></tr>
+</tbody></table>
+
+<div class="callout"><b>盘面一句话：</b>指数缩量收跌而个股活跃（超3500股上涨）——中国特化集团组建引爆化工/民爆，网安、量子科技接力走强，资金高低切换、高位AI人气股（文投控股/沐曦/寒武纪）大面积退潮，典型的存量博弈格局。</div>
+<div class="thought"><b>为什么会这样？</b>① <b>事件催化明确</b>：国务院批准组建中国特化集团，直接点燃化工/民爆34股涨停，成为昨日最强主线；② <b>高低切换</b>：前期涨幅巨大的AI应用/高位人气股（影视院线、GPU）获利了结，跌停14只多数为高位股，资金转向低位的化工、网安、量子；③ <b>存量博弈</b>：两市缩量至1.63万亿（-1900亿），沪市主力净流出123.7亿，增量资金不足导致板块轮动而非普涨，指数分化（科创50 -1.04% 而北证50 -0.06%）；④ <b>外围支撑缺位但夜里反转</b>：白天A股科技回调时隔夜外围尚未开盘，而美股存储链夜间大反攻（美光+5.78%、SOX+3.90%）为今日A股存储链提供补涨信号。风险点在于题材轮动过快、缺乏持续性主线，需盯紧成交额能否重回1.7万亿与网安/化工高标的连板高度。</div>
+</div>
+
+<footer class="disc">
+<b>免责声明：</b>本报告由 AI 自动整理，新闻未经独立核实，来自公开网络并附原文链接，请以官方与权威媒体为准；行情数据为 2026-12-03（周四）收盘快照，A股/美股/韩股均采用已收盘数据，未使用任何盘中快照，个别拿不到的条目已标注"收盘数据暂缺"。PE/市值为按收盘价折算的估算值。本报告仅供研究交流，<b>不构成任何投资建议</b>，据此操作风险自担。
+</footer>
+
+</div>
+</body>
+</html>
